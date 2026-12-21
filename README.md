@@ -2,7 +2,7 @@
 
 **[Read Online](Episode-01-What-Is-SCCM/SCCM-Beginners-Handbook.pdf) · [Download PDF](Episode-01-What-Is-SCCM/SCCM-Beginners-Handbook.pdf?raw=true)**
 
-![SCCM Beginner’s Handbook cover](Episode-01-What-Is-SCCM/Diagrams/cover-banner.svg)
+![MASTER SCCM Enterprise Infrastructure](Assets/master-sccm-hero.svg)
 
 Prepared by Nisar Muhammad. MASTER SCCM is a learning series for IT support engineers, systems administrators, and infrastructure learners.
 

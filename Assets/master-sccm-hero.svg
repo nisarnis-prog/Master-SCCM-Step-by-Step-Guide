@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520">
+
+  <title>MASTER SCCM - Enterprise Endpoint Management</title>
+  <desc>Conceptual SCCM infrastructure showing a central administration console, site infrastructure, and managed endpoints.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#071525"/>
+      <stop offset="1" stop-color="#123850"/>
+    </linearGradient>
+
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#1d4059"/>
+      <stop offset="1" stop-color="#10283a"/>
+    </linearGradient>
+
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#193c60"/>
+      <stop offset="1" stop-color="#09243d"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop stop-color="#147ba5" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#071525" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#7cc8e8" stroke-opacity=".045"/>
+    </pattern>
+
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0L6 3L0 6Z" fill="#36c5ea"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1440" height="520" rx="17" fill="url(#bg)"/>
+  <rect width="1440" height="520" rx="17" fill="url(#grid)"/>
+  <ellipse cx="1080" cy="250" rx="420" ry="330" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1440" height="6" fill="#27c6ed"/>
+
+  <!-- Series identity -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="60" y="71" font-size="19" font-weight="600" fill="#9ad6eb" letter-spacing="2">
+      ENTERPRISE ENDPOINT MANAGEMENT
+    </text>
+
+    <text x="56" y="155" font-size="73" font-weight="800" fill="#ffffff">
+      MASTER
+    </text>
+
+    <text x="56" y="246" font-size="110" font-weight="800" fill="#36d4f4">
+      SCCM
+    </text>
+
+    <rect x="62" y="268" width="112" height="5" rx="2" fill="#36d4f4"/>
+
+    <text x="60" y="315" fill="#ffffff" font-size="27" font-weight="600">
+      Microsoft Configuration Manager
+    </text>
+
+    <text x="60" y="354" fill="#acd1e3" font-size="24">
+      Learn. Build. Deploy.
+    </text>
+
+    <text x="60" y="398" fill="#72cbe8" font-size="19">
+      Applications | Updates | OS Deployment
+    </text>
+
+    <text x="60" y="460" font-size="19" fill="#b8cfe0">
+      Prepared by Nisar Muhammad
+    </text>
+  </g>
+
+  <!-- Visual divider -->
+  <path d="M590 55V465" stroke="#4d91ab" stroke-opacity=".35"/>
+
+  <!-- Infrastructure visual -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+
+    <!-- Administration console -->
+    <text x="650" y="49" font-size="16" font-weight="600" fill="#91d9f2" letter-spacing="1.2">
+      CENTRALIZED ADMINISTRATION
+    </text>
+
+    <rect x="650" y="74" width="315" height="198" rx="12" fill="#050c16"/>
+    <rect x="658" y="82" width="299" height="176" rx="6" fill="#e6eef6"/>
+
+    <!-- Illustrative console header -->
+    <rect x="658" y="82" width="299" height="25" rx="4" fill="#243f57"/>
+    <text x="669" y="99" font-size="10" fill="#ffffff" font-weight="600">
+      Configuration Manager - Illustrative Console
+    </text>
+
+    <!-- Navigation pane -->
+    <rect x="658" y="107" width="92" height="151" fill="#cedde9"/>
+
+    <g fill="#304b65" font-size="10">
+      <text x="669" y="129">Devices</text>
+      <text x="669" y="151">Collections</text>
+      <text x="669" y="173">Applications</text>
+      <text x="669" y="195">Updates</text>
+      <text x="669" y="217">Monitoring</text>
+    </g>
+
+    <rect x="663" y="202" width="83" height="21" fill="#75c8e7" opacity=".5"/>
+
+    <text x="765" y="128" fill="#203c54" font-size="13" font-weight="700">
+      Deployment status
+    </text>
+
+    <text x="765" y="146" font-size="10" fill="#668094">
+      Illustrative 500-device rollout
+    </text>
+
+    <!-- Deployment metrics -->
+    <circle cx="808" cy="191" r="32" fill="none" stroke="#bacbd9" stroke-width="12"/>
+    <circle cx="808" cy="191" r="32" fill="none" stroke="#22ad7b" stroke-width="12"
+      stroke-dasharray="174 201" transform="rotate(-90 808 191)"/>
+    <circle cx="808" cy="191" r="32" fill="none" stroke="#eeb653" stroke-width="12"
+      stroke-dasharray="17 201" stroke-dashoffset="-174" transform="rotate(-90 808 191)"/>
+    <circle cx="808" cy="191" r="32" fill="none" stroke="#d86464" stroke-width="12"
+      stroke-dasharray="10 201" stroke-dashoffset="-191" transform="rotate(-90 808 191)"/>
+
+    <text x="808" y="196" text-anchor="middle" fill="#203b53" font-size="17" font-weight="700">500</text>
+    <text x="858" y="176" font-size="10" fill="#23734e">435 Success</text>
+    <text x="858" y="192" font-size="10" fill="#9c7327">40 In Progress</text>
+    <text x="858" y="208" font-size="10" fill="#a95151">25 Errors</text>
+
+    <!-- Monitor stand -->
+    <rect x="790" y="272" width="34" height="22" fill="#61798b"/>
+    <rect x="754" y="293" width="106" height="7" rx="3" fill="#7a96aa"/>
+
+    <!-- Console to site -->
+    <path d="M965 165H1044" stroke="#36c5ea" stroke-width="2.5"
+      stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+
+    <!-- Site infrastructure -->
+    <text x="1050" y="49" font-size="16" font-weight="600" fill="#91d9f2" letter-spacing="1.2">
+      SITE INFRASTRUCTURE
+    </text>
+
+    <rect x="1048" y="74" width="329" height="226" rx="12" fill="#081624" stroke="#39728d"/>
+    <rect x="1060" y="86" width="305" height="31" rx="4" fill="#27475e"/>
+
+    <text x="1074" y="107" font-size="14" font-weight="600" fill="#c7ecf8">
+      Primary Site Infrastructure
+    </text>
+
+    <!-- Role servers -->
+    <g>
+      <rect x="1060" y="127" width="305" height="46" rx="4" fill="url(#panel)"/>
+      <rect x="1060" y="180" width="305" height="46" rx="4" fill="url(#panel)"/>
+      <rect x="1060" y="233" width="305" height="46" rx="4" fill="url(#panel)"/>
+
+      <g fill="#080f18">
+        <rect x="1072" y="137" width="45" height="26" rx="2"/>
+        <rect x="1072" y="190" width="45" height="26" rx="2"/>
+        <rect x="1072" y="243" width="45" height="26" rx="2"/>
+      </g>
+
+      <g fill="#42e4ad">
+        <circle cx="1082" cy="145" r="3"/>
+        <circle cx="1082" cy="198" r="3"/>
+        <circle cx="1082" cy="251" r="3"/>
+      </g>
+
+      <g stroke="#688498" stroke-width="2">
+        <path d="M1091 143H1108M1091 149H1108M1091 155H1108"/>
+        <path d="M1091 196H1108M1091 202H1108M1091 208H1108"/>
+        <path d="M1091 249H1108M1091 255H1108M1091 261H1108"/>
+      </g>
+
+      <g fill="#dceef9" font-size="15" font-weight="600">
+        <text x="1131" y="155">Management Point</text>
+        <text x="1131" y="208">Distribution Point</text>
+        <text x="1131" y="261">Software Update Point</text>
+      </g>
+    </g>
+
+    <!-- Logical connections to managed endpoints -->
+    <path d="M1212 300V323H734M734 323V341M957 323V341M1212 323V341"
+      fill="none" stroke="#35b9e1" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- Device 1 -->
+    <g transform="translate(642 344)">
+      <rect width="184" height="119" rx="8" fill="#07121c" stroke="#587f96"/>
+      <rect x="7" y="7" width="170" height="93" rx="3" fill="url(#screen)"/>
+      <text x="92" y="22" text-anchor="middle" font-size="10" fill="#b9e9f5">SOFTWARE INSTALLATION</text>
+      <rect x="67" y="31" width="50" height="33" rx="3" fill="#d6ebf5"/>
+      <path d="M72 39H112M72 46H105M72 53H98" stroke="#5080a2" stroke-width="2"/>
+      <rect x="28" y="74" width="128" height="6" rx="3" fill="#34516a"/>
+      <rect x="28" y="74" width="128" height="6" rx="3" fill="#39db9d"/>
+      <text x="92" y="94" text-anchor="middle" font-size="11" fill="#58e6af">Completed</text>
+      <path d="M83 119V132H101V119" fill="#67899d"/>
+      <rect x="61" y="132" width="62" height="4" rx="2" fill="#7896aa"/>
+    </g>
+
+    <!-- Device 2 -->
+    <g transform="translate(865 344)">
+      <rect width="184" height="119" rx="8" fill="#07121c" stroke="#587f96"/>
+      <rect x="7" y="7" width="170" height="93" rx="3" fill="url(#screen)"/>
+      <text x="92" y="22" text-anchor="middle" font-size="10" fill="#b9e9f5">WINDOWS UPDATES</text>
+      <circle cx="92" cy="46" r="15" fill="none" stroke="#62bbef" stroke-width="4"
+        stroke-dasharray="62 94"/>
+      <rect x="28" y="74" width="128" height="6" rx="3" fill="#34516a"/>
+      <rect x="28" y="74" width="92" height="6" rx="3" fill="#46b8ec"/>
+      <text x="92" y="94" text-anchor="middle" font-size="11" fill="#8ce0ff">Installing 72%</text>
+      <path d="M83 119V132H101V119" fill="#67899d"/>
+      <rect x="61" y="132" width="62" height="4" rx="2" fill="#7896aa"/>
+    </g>
+
+    <!-- Device 3 -->
+    <g transform="translate(1120 344)">
+      <rect width="184" height="119" rx="8" fill="#07121c" stroke="#587f96"/>
+      <rect x="7" y="7" width="170" height="93" rx="3" fill="url(#screen)"/>
+      <text x="92" y="22" text-anchor="middle" font-size="10" fill="#b9e9f5">OS DEPLOYMENT</text>
+      <g fill="#55c1ef">
+        <rect x="75" y="32" width="15" height="15"/>
+        <rect x="94" y="32" width="15" height="15"/>
+        <rect x="75" y="51" width="15" height="15"/>
+        <rect x="94" y="51" width="15" height="15"/>
+      </g>
+      <rect x="28" y="74" width="128" height="6" rx="3" fill="#34516a"/>
+      <rect x="28" y="74" width="54" height="6" rx="3" fill="#46b8ec"/>
+      <text x="92" y="94" text-anchor="middle" font-size="11" fill="#8ce0ff">Applying OS 42%</text>
+      <path d="M83 119V132H101V119" fill="#67899d"/>
+      <rect x="61" y="132" width="62" height="4" rx="2" fill="#7896aa"/>
+    </g>
+
+    <text x="970" y="505" text-anchor="middle" fill="#83a9be" font-size="13" letter-spacing="2">
+      MANAGED CLIENT ENDPOINTS
+    </text>
+
+  </g>
+</svg>
