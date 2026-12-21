@@ -21,13 +21,51 @@ Prepared by Nisar Muhammad. MASTER SCCM is a learning series for IT support engi
 - [Learning roadmap and glossary](Episode-01-What-Is-SCCM/Learning-Roadmap.md)
 - [Microsoft Learn references](Episode-01-What-Is-SCCM/References.md)
 
-## Series roadmap
+## Continue Your MASTER SCCM Journey
 
-| Episode | Status |
-| --- | --- |
-| 01 — What Is SCCM? | Handbook available |
-| 02 — Build Your Own SCCM | **Coming Soon** |
-| 03 — Practical demonstrations | Planned |
+Build your SCCM expertise step by step, from fundamentals to real-world enterprise administration.
+
+### Episode 01 - What Is SCCM?
+![Status](https://img.shields.io/badge/Status-Available-success)
+
+- SCCM fundamentals and architecture
+- Enterprise endpoint management concepts
+- 40 interview questions and answers
+- Structured learning roadmap
+
+[Read the Beginner's Handbook](Episode-01-What-Is-SCCM/SCCM-Beginners-Handbook.pdf) | [Download PDF](Episode-01-What-Is-SCCM/SCCM-Beginners-Handbook.pdf?raw=true)
+
+### Episode 02 - Build Your Own SCCM
+![Status](https://img.shields.io/badge/Status-Coming%20Soon-orange)
+
+Build your own SCCM infrastructure from scratch:
+
+- Virtual lab setup
+- Active Directory and DNS
+- SQL Server and installation prerequisites
+- Configuration Manager installation
+- Management Point, Distribution Point and Software Update Point
+- Discovery, boundaries and client deployment
+
+A dedicated step-by-step implementation guide will accompany this episode.
+
+### Episode 03 - SCCM Practical Implementation
+![Status](https://img.shields.io/badge/Status-Coming%20Soon-orange)
+
+Put your SCCM infrastructure into action:
+
+- Centralized application and software deployment
+- Windows patch management
+- Automated operating system deployment
+- Deployment monitoring and reporting
+- Practical troubleshooting scenarios
+
+A dedicated hands-on practical guide will accompany this episode.
+
+---
+
+**Star this repository and return for upcoming episodes and free learning guides.**
+
 
 ## License
 
