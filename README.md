@@ -40,6 +40,8 @@ Build your SCCM expertise step by step, from fundamentals to real-world enterpri
 
 Build your own SCCM infrastructure from scratch:
 
+- SCCM and software licensing - evaluation editions and production licensing
+- Compatible software versions and official download sources
 - Virtual lab setup
 - Active Directory and DNS
 - SQL Server and installation prerequisites
