@@ -918,3 +918,16 @@ Microsoft Learn
 - [What is Configuration Manager?](https://learn.microsoft.com/en-us/intune/configmgr/core/understand/introduction)
 - [Plan site system roles](https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/hierarchy/plan-for-site-system-servers-and-site-system-roles)
 - [Co-management workloads](https://learn.microsoft.com/en-us/intune/configmgr/comanage/workloads)
+
+
+## Licensing awareness
+
+Use official evaluation media for an isolated learning lab. Evaluation releases are time-limited and do not grant permanent or production rights.
+
+- **Configuration Manager** and **Intune** have different entitlements. The Configuration Manager evaluation, Intune tenant trial, and co-management eligibility each have their own terms. Confirm any Configuration Manager production rights, Microsoft Entra requirements, and Intune administrator licensing before co-managing devices.
+- **Windows Server, Windows 11 and SQL Server** retain their own licensing and evaluation terms in a virtual lab. Hyper-V is part of a qualifying host operating system. Installing Hyper-V does not license the guest VMs.
+- **Version compatibility comes first.** A product being available to download does not make it supported in every Configuration Manager release. Check the site, server OS, SQL and ADK combination before creating a lab.
+
+[Configuration Manager licensing FAQ](https://learn.microsoft.com/en-us/intune/configmgr/core/understand/product-and-licensing-faq) · [Microsoft Evaluation Center](https://www.microsoft.com/en-us/evalcenter/) · [Co-management requirements](https://learn.microsoft.com/en-us/intune/configmgr/comanage/overview)
+
+For the pinned lab versions, expiry periods, installation procedures and conversion options, see [Episode 02: Build Your Own SCCM](../Episode-02-Build-Your-Own-SCCM/SCCM-Installation-and-Configuration-Guide.md).
