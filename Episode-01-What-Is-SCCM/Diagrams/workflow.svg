@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 104" width="960" height="104">
+<title>Deployment workflow from policy through reporting</title><rect width="960" height="104" rx="24" fill="#e8f5f8"/>
+<path d="M228 51 L257 51" stroke="#17778b" stroke-width="3" fill="none"/><polygon points="257,51 246.46900925731552,56.75310646325043 246.46900925731552,45.24689353674957" fill="#17778b"/>
+<path d="M465 51 L494 51" stroke="#17778b" stroke-width="3" fill="none"/><polygon points="494,51 483.4690092573155,56.75310646325043 483.4690092573155,45.24689353674957" fill="#17778b"/>
+<path d="M702 51 L731 51" stroke="#17778b" stroke-width="3" fill="none"/><polygon points="731,51 720.4690092573155,56.75310646325043 720.4690092573155,45.24689353674957" fill="#17778b"/>
+<rect x="20" y="20" width="208" height="63" rx="9" fill="#12324a"/><text x="124.0" y="47" fill="#fff" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="21" font-weight="700">Define &amp; target</text><text x="124.0" y="69" fill="#acf0f3" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16">Console / provider</text>
+<rect x="257" y="20" width="208" height="63" rx="9" fill="#12324a"/><text x="361.0" y="47" fill="#fff" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="21" font-weight="700">Deliver policy</text><text x="361.0" y="69" fill="#acf0f3" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16">Management point</text>
+<rect x="494" y="20" width="208" height="63" rx="9" fill="#12324a"/><text x="598.0" y="47" fill="#fff" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="21" font-weight="700">Run on client</text><text x="598.0" y="69" fill="#acf0f3" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16">Fetch content as needed</text>
+<rect x="731" y="20" width="208" height="63" rx="9" fill="#12324a"/><text x="835.0" y="47" fill="#fff" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="21" font-weight="700">Report outcome</text><text x="835.0" y="69" fill="#acf0f3" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16">Monitoring</text>
+</svg>
