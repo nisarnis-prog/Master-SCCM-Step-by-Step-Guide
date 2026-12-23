@@ -36,20 +36,25 @@ Build your SCCM expertise step by step, from fundamentals to real-world enterpri
 [Read the Beginner's Handbook](Episode-01-What-Is-SCCM/SCCM-Beginners-Handbook.pdf) | [Download PDF](Episode-01-What-Is-SCCM/SCCM-Beginners-Handbook.pdf?raw=true)
 
 ### Episode 02 - Build Your Own SCCM
-![Status](https://img.shields.io/badge/Status-Coming%20Soon-orange)
+![Status](https://img.shields.io/badge/Status-Available-success)
 
 Build your own SCCM infrastructure from scratch:
 
 - SCCM and software licensing - evaluation editions and production licensing
 - Compatible software versions and official download sources
-- Virtual lab setup
-- Active Directory and DNS
-- SQL Server and installation prerequisites
-- Configuration Manager installation
+- Hardware requirements and Hyper-V virtual lab setup
+- Windows Server and Windows 11 installation
+- Active Directory and DNS configuration
+- SQL Server 2022 installation and configuration
+- Configuration Manager installation and prerequisites
 - Management Point, Distribution Point and Software Update Point
 - Discovery, boundaries and client deployment
+- Device Collections and lab validation
+- Installation troubleshooting and interview preparation
 
-A dedicated step-by-step implementation guide will accompany this episode.
+[Read the Implementation Guide](Episode-02-Build-Your-Own-SCCM/SCCM-Installation-and-Configuration-Guide.pdf) | [Download PDF](Episode-02-Build-Your-Own-SCCM/SCCM-Installation-and-Configuration-Guide.pdf?raw=true) | [Read in Markdown](Episode-02-Build-Your-Own-SCCM/SCCM-Installation-and-Configuration-Guide.md)
+
+[Explore Episode 02 Resources](Episode-02-Build-Your-Own-SCCM/README.md)
 
 ### Episode 03 - SCCM Practical Implementation
 ![Status](https://img.shields.io/badge/Status-Coming%20Soon-orange)
