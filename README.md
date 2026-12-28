@@ -56,22 +56,31 @@ Build your own SCCM infrastructure from scratch:
 
 [Explore Episode 02 Resources](Episode-02-Build-Your-Own-SCCM/README.md)
 
-### Episode 03 - SCCM Practical Implementation
-![Status](https://img.shields.io/badge/Status-Coming%20Soon-orange)
+### Episode 03 - SCCM In Action
+![Status](https://img.shields.io/badge/Status-Available-success)
 
-Put your SCCM infrastructure into action:
+Put your SCCM infrastructure into action in the fictional LAB training environment:
 
 - Centralized application and software deployment
+- Required and Available deployments
+- Detection methods and silent installation
 - Windows patch management
-- Automated operating system deployment
+- Software Update Groups and Automatic Deployment Rules
+- Windows 11 operating system deployment
+- PXE, Windows PE and Task Sequences
 - Deployment monitoring and reporting
-- Practical troubleshooting scenarios
+- CMTrace and SCCM log troubleshooting
+- Practical lab exercises
+- Scenario-based interview questions and answers
+- Administration checklists and PowerShell reference
 
-A dedicated hands-on practical guide will accompany this episode.
+[Read the Practical Implementation Guide](Episode-03-SCCM-In-Action/MASTER_SCCM_Practical_Implementation_and_Administration_Guide.pdf) | [Download PDF](Episode-03-SCCM-In-Action/MASTER_SCCM_Practical_Implementation_and_Administration_Guide.pdf?raw=true) | [Read in Markdown](Episode-03-SCCM-In-Action/MASTER_SCCM_Practical_Implementation_and_Administration_Guide.md)
+
+[Explore Episode 03 Resources](Episode-03-SCCM-In-Action/README.md)
 
 ---
 
-**Star this repository and return for upcoming episodes and free learning guides.**
+**Congratulations! Your MASTER SCCM learning journey is now complete — from SCCM fundamentals to infrastructure configuration and practical enterprise administration.**
 
 
 ## License
