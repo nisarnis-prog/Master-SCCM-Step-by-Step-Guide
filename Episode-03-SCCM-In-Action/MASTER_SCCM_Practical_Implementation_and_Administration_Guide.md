@@ -63,7 +63,17 @@ Application Deployment | Windows Patch Management | Operating System Deployment 
 - **Bare metal.** Image a disposable VM through a restricted PXE deployment. Prove disk, network, client and application results independently.
 - **Operations.** Build an evidence trail that records the collection, intent, timestamps, outcomes and owner of exceptions.
 
-Microsoft lists 2609 as both baseline and in-console update, build **5.00.9152.1000**. September 28, 2026 is the listed early-ring availability date and March 28, 2028 is the support end date. EP02's published installation guide pins **2509**. EP03's approved videos use **2609**. Keep the established lab topology and review the 2609 update checklist, installed hotfixes and compatibility matrices before performing a site upgrade. An existing site uses the in-console update path. Verify the site and console versions after servicing, then verify pilot client versions. The PDF figures depict training layouts. [Supported versions](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/updates) · [2609 changes](https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/changes/whats-new-version-2609) · [2609 checklist](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/checklist-for-installing-update-2609)
+Microsoft lists **2609** as a supported baseline and in-console update, with site build **5.00.9152.1000** and support through March 28, 2028. EP02's installation guide uses **2509** (site build **5.00.9141**). EP03's videos use 2609 and retain the same fictional lab topology. [Supported versions](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/updates)
+
+#### Important: Configuration Manager 2609 Servicing Advisory
+
+Microsoft withdrew the **October 26, 2026** update on **November 11** after finding that group discovery could remove collection members. The replacement shipped **December 11, 2026**. [Release history and fixes](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2609/2377842)
+
+- **New site:** Use Microsoft's latest supported 2609 baseline media, then check for applicable in-console updates.
+- **Earlier 2609:** Check **Version** in **Administration > Site Configuration > Sites**. In **Updates and Servicing**, show **Package GUID** and match it against the original GA and early-ring entries in **KB39838027**. If affected, check whether the catch-up update is offered or installed. It performs a site reset and updates the client to **5.00.9152.1007**. Recheck group discovery and collection membership. The KB lists component security fixes and HTTPS content and management point fallback fixes. [KB39838027](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2609/39838027)
+- **Upgrading from 2509:** Install the December replacement in-console at the top-level site. Back up the site database for recovery and run prerequisite checks to catch blockers. Verify supported SQL, avoid ODBC **18.7.1.1** before upgrading, and enable enhanced security on any existing cloud management gateway. The catch-up hotfix does not enable it. Check updated site and console versions, then validate pilot clients before broad rollout to limit deployment regressions.
+
+[2609 checklist](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/checklist-for-installing-update-2609) · [In-console update procedure](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/install-in-console-updates) · [Known issues](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/install/release-notes)
 
 ### 02. Training lab readiness checklist
 

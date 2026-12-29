@@ -2,6 +2,16 @@
 
 Verified 29 December 2026. The lab procedures were document-reviewed and were not run against live infrastructure. VLC product metadata was read from its checksum-verified MSI without executing the installer.
 
+## Configuration Manager 2609 servicing advisory
+
+- [2609 release history and fixes](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2609/2377842)
+- [KB39838027 catch-up update and CMG prerequisite](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2609/39838027)
+- [2609 upgrade checklist](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/checklist-for-installing-update-2609)
+- [Current branch release notes](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/install/release-notes)
+- [In-console update procedure](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/install-in-console-updates)
+
+## Full technical reference list
+
 - [vlc 3.0.23 win64.msi](https://get.videolan.org/vlc/3.0.23/win64/vlc-3.0.23-win64.msi)
 - [create applications](https://learn.microsoft.com/en-us/intune/configmgr/apps/deploy-use/create-applications)
 - [deploy applications](https://learn.microsoft.com/en-us/intune/configmgr/apps/deploy-use/deploy-applications)
@@ -9,7 +19,6 @@ Verified 29 December 2026. The lab procedures were document-reviewed and were no
 - [client health checks](https://learn.microsoft.com/en-us/intune/configmgr/core/clients/manage/client-health-checks)
 - [create collections](https://learn.microsoft.com/en-us/intune/configmgr/core/clients/manage/collections/create-collections)
 - [use maintenance windows](https://learn.microsoft.com/en-us/intune/configmgr/core/clients/manage/collections/use-maintenance-windows)
-- [whats new version 2609](https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/changes/whats-new-version-2609)
 - [site and site system prerequisites](https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/configs/site-and-site-system-prerequisites)
 - [support for sql server versions](https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/configs/support-for-sql-server-versions)
 - [support for windows 11](https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/configs/support-for-windows-11)
@@ -19,10 +28,14 @@ Verified 29 December 2026. The lab procedures were document-reviewed and were no
 - [log files](https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/hierarchy/log-files)
 - [configure role based administration](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/configure/configure-role-based-administration)
 - [define site boundaries and boundary groups](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/configure/define-site-boundaries-and-boundary-groups)
+- [release notes](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/install/release-notes)
 - [checklist for installing update 2609](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/checklist-for-installing-update-2609)
 - [configuring reporting](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/configuring-reporting)
+- [install in console updates](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/install-in-console-updates)
 - [updates](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/updates)
 - [cmtrace](https://learn.microsoft.com/en-us/intune/configmgr/core/support/cmtrace)
+- [2377842](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2609/2377842)
+- [39838027](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2609/39838027)
 - [create a task sequence to install an operating system](https://learn.microsoft.com/en-us/intune/configmgr/osd/deploy-use/create-a-task-sequence-to-install-an-operating-system)
 - [deploy a task sequence](https://learn.microsoft.com/en-us/intune/configmgr/osd/deploy-use/deploy-a-task-sequence)
 - [use pxe to deploy windows over the network](https://learn.microsoft.com/en-us/intune/configmgr/osd/deploy-use/use-pxe-to-deploy-windows-over-the-network)
